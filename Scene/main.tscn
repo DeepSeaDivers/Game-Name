@@ -1,0 +1,20 @@
+[gd_scene load_steps=2 format=3 uid="uid://cmvwwsyb3ec5k"]
+
+[ext_resource type="Texture2D" uid="uid://87ke08skdwhd" path="res://Assets/Images/Messenger_creation_EBD88595-E148-4B6B-A8F4-2D89F2C3B000.jpg" id="1_f6udf"]
+
+[node name="Main" type="Node2D"]
+
+[node name="Sample Node" type="CanvasGroup" parent="."]
+
+[node name="Title" type="Label" parent="Sample Node"]
+offset_right = 1153.0
+offset_bottom = 175.0
+text = "THIS IS A GAME
+FREDATOR
+"
+horizontal_alignment = 1
+
+[node name="Fredatorial" type="Sprite2D" parent="Sample Node"]
+position = Vector2(576.21, 385.69623)
+scale = Vector2(0.7619934, 0.4864741)
+texture = ExtResource("1_f6udf")
