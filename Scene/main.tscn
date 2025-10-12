@@ -1,8 +1,10 @@
-[gd_scene load_steps=2 format=3 uid="uid://cmvwwsyb3ec5k"]
+[gd_scene load_steps=3 format=3 uid="uid://cmvwwsyb3ec5k"]
 
 [ext_resource type="Texture2D" uid="uid://87ke08skdwhd" path="res://Assets/Images/Messenger_creation_EBD88595-E148-4B6B-A8F4-2D89F2C3B000.jpg" id="1_f6udf"]
+[ext_resource type="Script" uid="uid://bml7docwdyu1m" path="res://Script/main.gd" id="1_sblpm"]
 
 [node name="Main" type="Node2D"]
+script = ExtResource("1_sblpm")
 
 [node name="Sample Node" type="CanvasGroup" parent="."]
 
@@ -18,3 +20,12 @@ horizontal_alignment = 1
 position = Vector2(576.21, 385.69623)
 scale = Vector2(0.7619934, 0.4864741)
 texture = ExtResource("1_f6udf")
+
+[node name="Button" type="Button" parent="."]
+offset_left = 507.0
+offset_top = 514.0
+offset_right = 613.0
+offset_bottom = 561.0
+text = "Click me"
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
