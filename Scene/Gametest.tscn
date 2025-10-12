@@ -1,0 +1,27 @@
+[gd_scene load_steps=3 format=3 uid="uid://cy735jojg4kib"]
+
+[ext_resource type="Texture2D" uid="uid://87ke08skdwhd" path="res://Assets/Images/Messenger_creation_EBD88595-E148-4B6B-A8F4-2D89F2C3B000.jpg" id="1_4p5xs"]
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_cuepd"]
+
+[node name="World" type="Node3D"]
+
+[node name="Ground" type="MeshInstance3D" parent="."]
+transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, -0.007982016, 0, 0)
+mesh = SubResource("PlaneMesh_cuepd")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.598997, 3.5767903, 0)
+light_color = Color(0.44313726, 0.1254902, 0.23137255, 1)
+light_energy = 0.545
+light_indirect_energy = 4.892
+light_angular_distance = 45.59
+shadow_enabled = true
+
+[node name="Camera3D" type="Camera3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 5)
+
+[node name="Sprite3D" type="Sprite3D" parent="."]
+transform = Transform3D(0.15, 0, 0, 0, 0.15, 0, 0, 0, 0.15, 0, 0.5, 0)
+billboard = 2
+texture = ExtResource("1_4p5xs")
