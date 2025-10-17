@@ -17,15 +17,31 @@ FREDATOR
 horizontal_alignment = 1
 
 [node name="Fredatorial" type="Sprite2D" parent="Sample Node"]
-position = Vector2(576.21, 385.69623)
-scale = Vector2(0.7619934, 0.4864741)
+position = Vector2(82.172, 334.848)
+scale = Vector2(0.154536, 0.204886)
 texture = ExtResource("1_f6udf")
 
-[node name="Button" type="Button" parent="."]
-offset_left = 507.0
-offset_top = 514.0
-offset_right = 613.0
-offset_bottom = 561.0
-text = "Click me"
+[node name="Play" type="Button" parent="."]
+offset_left = 528.0
+offset_top = 276.0
+offset_right = 634.0
+offset_bottom = 323.0
+text = "Play"
 
-[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
+[node name="Options" type="Button" parent="."]
+offset_left = 528.0
+offset_top = 357.0
+offset_right = 634.0
+offset_bottom = 404.0
+text = "Options"
+
+[node name="Exit" type="Button" parent="."]
+offset_left = 526.0
+offset_top = 435.0
+offset_right = 632.0
+offset_bottom = 482.0
+text = "Exit"
+
+[connection signal="pressed" from="Play" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="Options" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="Exit" to="." method="_on_button_pressed"]
