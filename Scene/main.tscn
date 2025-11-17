@@ -1,6 +1,5 @@
-[gd_scene load_steps=3 format=3 uid="uid://cmvwwsyb3ec5k"]
+[gd_scene load_steps=2 format=3 uid="uid://cmvwwsyb3ec5k"]
 
-[ext_resource type="Texture2D" uid="uid://87ke08skdwhd" path="res://Assets/Images/Messenger_creation_EBD88595-E148-4B6B-A8F4-2D89F2C3B000.jpg" id="1_f6udf"]
 [ext_resource type="Script" uid="uid://bml7docwdyu1m" path="res://Script/main.gd" id="1_sblpm"]
 
 [node name="Main" type="Node2D"]
@@ -15,11 +14,6 @@ text = "THIS IS A GAME
 FREDATOR
 "
 horizontal_alignment = 1
-
-[node name="Fredatorial" type="Sprite2D" parent="Sample Node"]
-position = Vector2(82.172, 334.848)
-scale = Vector2(0.154536, 0.204886)
-texture = ExtResource("1_f6udf")
 
 [node name="Play" type="Button" parent="."]
 offset_left = 528.0

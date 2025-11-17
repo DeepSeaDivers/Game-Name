@@ -1,0 +1,18 @@
+[gd_scene load_steps=3 format=3 uid="uid://du15rmv6a4pfc"]
+
+[ext_resource type="Texture2D" uid="uid://87ke08skdwhd" path="res://Assets/Images/Messenger_creation_EBD88595-E148-4B6B-A8F4-2D89F2C3B000.jpg" id="1_6l3be"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_j8lcb"]
+
+[node name="Player" type="Node2D"]
+
+[node name="CharacterBody2D" type="CharacterBody2D" parent="."]
+
+[node name="Sprite2D" type="Sprite2D" parent="CharacterBody2D"]
+position = Vector2(-2.98023e-07, 0)
+scale = Vector2(0.0238379, 0.02)
+texture = ExtResource("1_6l3be")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D"]
+shape = SubResource("RectangleShape2D_j8lcb")
+debug_color = Color(5.77569e-07, 0.577451, 0.814301, 0.42)
